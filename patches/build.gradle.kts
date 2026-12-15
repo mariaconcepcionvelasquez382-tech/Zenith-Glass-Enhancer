@@ -10,17 +10,16 @@ plugins {
     alias(libs.plugins.animalsniffer)
 }
 
-group = "app.template"
+group = "app.zenith.glass.enhancer"
 
 patches {
-    // TODO: Update this section with your project details.
     about {
-        name = "UserXYZ Patches"
-        description = "Patches for apps I like"
-        source = "git@github.com:UserXYZ/morphe-patches.git"
-        author = "Awesome dev"
-        contact = "na"
-        website = "na"
+        name = "Zenith Glass Enhancer"
+        description = "Independent visual and lyrics enhancement patches for Zenith"
+        source = "https://github.com/mariaconcepcionvelasquez382-tech/Zenith-Glass-Enhancer"
+        author = "Erick"
+        contact = "https://github.com/mariaconcepcionvelasquez382-tech"
+        website = "https://github.com/mariaconcepcionvelasquez382-tech/Zenith-Glass-Enhancer"
         license = "GPLv3"
     }
 }
